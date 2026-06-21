@@ -103,3 +103,9 @@ All code is fully documented in the Jupyter Notebook: [`notebooks/image_classifi
 3. **CNN Development**: Builds and trains the baseline CNN using the Adam optimizer over 10 epochs.
 4. **Enhancements**: Implements data augmentation hooks, inserts BatchNormalization and Dropout layers, and fits the model using the augmented flow over 20 epochs.
 5. **Model Evaluation**: Generates metrics via `classification_report` and plots confusion heatmaps using `seaborn`.
+
+
+---
+
+## 💭 Course Reflection
+Building this CNN image classifier helped bridge the gap between theoretical deep learning and practical model deployment. Working with TensorFlow and tuning hyperparameters taught me the importance of data augmentation and early stopping to prevent overfitting.
